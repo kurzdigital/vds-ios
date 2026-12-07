@@ -31,7 +31,12 @@ __attribute__((visibility("default")))
 @property (nonatomic, copy) NSArray<VDSFeature *> *features;
 @property (nonatomic, copy) NSData *digest;
 @property (nonatomic, copy) NSData *signature;
+// Empty for an unsigned seal and for a seal that only references its
+// certificate.
 @property (nonatomic, copy) NSData *certificate;
+// The reference to the signer certificate: the country code and the
+// serial number in hex. Empty if the seal has none.
+@property (nonatomic, copy) NSString *certificateReference;
 @property (nonatomic, copy) NSString *name;
 
 - (instancetype)initWithHeader:(VDSNCHeader *)header
@@ -39,6 +44,7 @@ __attribute__((visibility("default")))
                         digest:(NSData *)digest
                      signature:(NSData *)signature
                    certificate:(NSData *)certificate
+          certificateReference:(NSString *)certificateReference
                           name:(NSString *)name;
 
 - (VDSNCVerificationResult)verify:(NSString *)cmsFilePath;

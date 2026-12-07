@@ -39,8 +39,8 @@ VDS_EXPORT NSString * const SealMetaDocumentType;
 VDS_EXPORT NSString * const SealMetaDocumentIssueDate;
 VDS_EXPORT NSString * const SealMetaSignatureCreationDate;
 
-// One type for all proprietary seal formats. What used to be a per
-// format header is a list of named metadata features here.
+// One type for all proprietary seal formats. The header of each format is
+// a list of named metadata features.
 __attribute__((visibility("default")))
 @interface SealResult : NSObject
 

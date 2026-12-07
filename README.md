@@ -119,7 +119,7 @@ If you encounter any issues or have any questions, we encourage you to open
 an issue in the GitHub issue tracker.
 
 [vds]: https://visibledigitalseal.org/
-[vdsnc]: https://www.icao.int/Security/FAL/TRIP/PublishingImages/Pages/Publications/Guidelines%20-%20VDS%20for%20Travel-Related%20Public%20Health%20Proofs.pdf
+[vdsnc]: https://www.icao.int/sites/default/files/TRIP/Publications/Technical-Report-Visible-Digital-Seal-NC-V1.4.pdf
 [idb]: https://www.icao.int/sites/default/files/TRIP/Publications/ICAO-TR-ICAO-Datastructure-for-Barcode.pdf
 [doc2d]: https://fr.wikipedia.org/wiki/2D-Doc
 [checkat]: https://github.com/Yepoleb/idcard-qr

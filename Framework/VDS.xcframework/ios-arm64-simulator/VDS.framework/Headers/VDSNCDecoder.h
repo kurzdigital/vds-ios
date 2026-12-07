@@ -21,6 +21,7 @@ __attribute__((visibility("default")))
                                              now:(nullable NSDate *)now;
 
 + (VDSVerification *)verifyWithCertificate:(NSData *)certificate
+                      certificateReference:(NSString *)certificateReference
                                  signature:(NSData *)signature
                                     digest:(NSData *)digest
                              trustMaterial:(VDSTrustMaterial *)trust

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.8.0
+* Decode Spain's mobile DNI (MiDNI), every ICAO VDS-NC type and all data
+  identifiers of the 2D-Doc specification (ANTS 3.3.9)
+* Fix reads past the end of malformed seal data
+* Update OpenSSL to 3.5.10 (LTS) and zlib to 1.4
+* Breaking: many feature names and value types follow their specifications;
+  the VDS-NC verification takes the certificate reference;
+  `doc2d::perimeter01Profile()` replaces `doc2d::defaultProfiles()`
+
 ## 2.7.0
 * Decode the national IDB messages of the Icelandic ID card: full name, face image
 * Decode the national IDB messages of German documents (BSI TR-03137 Part 1)
