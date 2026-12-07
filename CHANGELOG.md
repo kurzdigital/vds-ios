@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.8.1
+* Android: export only the JNI functions, so the OpenSSL and zlib of this
+  library cannot clash with those of an app
+
 ## 2.8.0
 * Decode Spain's mobile DNI (MiDNI), every ICAO VDS-NC type and all data
   identifiers of the 2D-Doc specification (ANTS 3.3.9)

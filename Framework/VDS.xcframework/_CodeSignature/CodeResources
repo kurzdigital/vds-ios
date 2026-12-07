@@ -62,7 +62,7 @@
 		</data>
 		<key>ios-arm64-simulator/VDS.framework/Info.plist</key>
 		<data>
-		6OAHuPldHcWb6a9Sn4cdP0cP+SM=
+		GWKxknqAXU9wn5V/7kn7uy92cDo=
 		</data>
 		<key>ios-arm64-simulator/VDS.framework/Modules/module.modulemap</key>
 		<data>
@@ -134,7 +134,7 @@
 		</data>
 		<key>ios-arm64/VDS.framework/Info.plist</key>
 		<data>
-		oTA/N7GUvuTUoEppD6egT3UVB5g=
+		p2wspo347u/Hz6i+VunDRhIZGnc=
 		</data>
 		<key>ios-arm64/VDS.framework/Modules/module.modulemap</key>
 		<data>
@@ -253,7 +253,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/LGBJYkxaypc6WhYx+5QhmdbsA6jdgcQCgvu3so1mXg=
+			EZQl1yfiDrclptTDTccqs568FrTiyQcCwR+pmsorU9U=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/VDS.framework/Modules/module.modulemap</key>
@@ -379,7 +379,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sXiCO5GyZ6cWP1hebZ3MrUhtRjjzurZrl3Hdql2raPc=
+			RfvkduszW3zHfzZZTFClfTJx+DoMJuoqzKUY1Ndrbck=
 			</data>
 		</dict>
 		<key>ios-arm64/VDS.framework/Modules/module.modulemap</key>
