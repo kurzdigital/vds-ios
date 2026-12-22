@@ -9,6 +9,7 @@
 #import "VDSHeader.h"
 #import "VDSNC.h"
 #import "VDSNCDecoder.h"
+#import "VDSPqc.h"
 #import "VDSResult.h"
 #import "VDSVerification.h"
 #import "VDSDecoder.h"

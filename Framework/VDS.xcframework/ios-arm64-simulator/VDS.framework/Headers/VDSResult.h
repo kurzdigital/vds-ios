@@ -2,6 +2,7 @@
 
 #import "VDSHeader.h"
 #import "VDSFeature.h"
+#import "VDSPqc.h"
 #import "VDSVerification.h"
 
 NS_ASSUME_NONNULL_BEGIN
@@ -16,6 +17,9 @@ __attribute__((visibility("default")))
 @property (nonatomic, strong) NSData *digest;
 @property (nonatomic, strong) NSData *signature;
 @property (nonatomic, copy) NSString *name;
+// The experimental second signature. Not present unless the seal is one of
+// the Seal Studio demo profiles and holds the field.
+@property (nonatomic, strong) VDSPqcField *pqc;
 
 - (instancetype)initWithHeader:(VDSHeader *)header
                       features:(NSArray<VDSFeature *> *)features

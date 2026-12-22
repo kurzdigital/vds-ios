@@ -105,6 +105,20 @@ let verification = idbResult.verify(with: trust)
 `.invalidSignature` or `.unsigned`. `verification.certificate` holds the
 DER encoding of the certificate that verified the signature.
 
+### Experimental post-quantum signature
+
+The demo profiles of the Seal Studio can hold a second, experimental
+signature. `VDSResult` and `IDBResult` check it with the same trust
+material:
+
+```swift
+let status = idbResult.pqc.verify(with: verification, trustMaterial: trust)
+```
+
+`status` is a `VDSPqcStatus`: `.notPresent`, `.valid`, `.invalid`,
+`.unknownAlgorithm` or `.noKey`. `verification.status` stays decisive for
+the seal.
+
 ## Changelog
 
 [Changelog](CHANGELOG.md)

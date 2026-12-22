@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.9.0
+* Verify the experimental post-quantum signature (UOV) of the Seal Studio
+  demo seals with `verifyPqc()`; the result of `verify()` does not change
+* Ignore elements after the signature of a VDS, which it does not cover
+
 ## 2.8.1
 * Android: export only the JNI functions, so the OpenSSL and zlib of this
   library cannot clash with those of an app
